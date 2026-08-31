@@ -2,7 +2,7 @@
 
 OpenSTA is a static timing analysis (STA) tool used to verify the timing correctness of digital circuits at the gate level. It analyzes the timing paths in a design based on the netlist, timing libraries, and design constraints to check for violations of setup and hold times. It calculates delays caused by cells and identifies critical paths.
 
----
+--- 
  
 ## Technical Terminology
 
