@@ -54,7 +54,7 @@ OpenSTA is a static timing analysis (STA) tool used to verify the timing correct
 `read_verilog file_synth.v`
 
 **iii) Links the loaded netlist and library to the top module name:**
-`link_design file`
+`link_design 'top_module_name_file`
 
 **iv) Loads your timing constraints from an SDC file:**
 `read_sdc file.sdc`
